@@ -1,0 +1,15 @@
+C:\Users\subhanshh\Desktop\New folder (2)\work123\work123\bin\Debug\net8.0\work123.exe
+C:\Users\subhanshh\Desktop\New folder (2)\work123\work123\bin\Debug\net8.0\work123.deps.json
+C:\Users\subhanshh\Desktop\New folder (2)\work123\work123\bin\Debug\net8.0\work123.runtimeconfig.json
+C:\Users\subhanshh\Desktop\New folder (2)\work123\work123\bin\Debug\net8.0\work123.dll
+C:\Users\subhanshh\Desktop\New folder (2)\work123\work123\bin\Debug\net8.0\work123.pdb
+C:\Users\subhanshh\Desktop\New folder (2)\work123\work123\obj\Debug\net8.0\work123.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\subhanshh\Desktop\New folder (2)\work123\work123\obj\Debug\net8.0\work123.AssemblyInfoInputs.cache
+C:\Users\subhanshh\Desktop\New folder (2)\work123\work123\obj\Debug\net8.0\work123.AssemblyInfo.cs
+C:\Users\subhanshh\Desktop\New folder (2)\work123\work123\obj\Debug\net8.0\work123.csproj.CoreCompileInputs.cache
+C:\Users\subhanshh\Desktop\New folder (2)\work123\work123\obj\Debug\net8.0\work123.sourcelink.json
+C:\Users\subhanshh\Desktop\New folder (2)\work123\work123\obj\Debug\net8.0\work123.dll
+C:\Users\subhanshh\Desktop\New folder (2)\work123\work123\obj\Debug\net8.0\refint\work123.dll
+C:\Users\subhanshh\Desktop\New folder (2)\work123\work123\obj\Debug\net8.0\work123.pdb
+C:\Users\subhanshh\Desktop\New folder (2)\work123\work123\obj\Debug\net8.0\work123.genruntimeconfig.cache
+C:\Users\subhanshh\Desktop\New folder (2)\work123\work123\obj\Debug\net8.0\ref\work123.dll

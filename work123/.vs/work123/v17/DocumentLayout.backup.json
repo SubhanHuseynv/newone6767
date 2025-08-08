@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\subhanshh\\Desktop\\New folder (2)\\work123\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{307F2A3F-79E0-40FD-820C-E2831D4009E1}|work123\\work123.csproj|c:\\users\\subhanshh\\desktop\\new folder (2)\\work123\\work123\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{307F2A3F-79E0-40FD-820C-E2831D4009E1}|work123\\work123.csproj|solutionrelative:work123\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{307F2A3F-79E0-40FD-820C-E2831D4009E1}|work123\\work123.csproj|c:\\users\\subhanshh\\desktop\\new folder (2)\\work123\\work123\\models\\subscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{307F2A3F-79E0-40FD-820C-E2831D4009E1}|work123\\work123.csproj|solutionrelative:work123\\models\\subscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{307F2A3F-79E0-40FD-820C-E2831D4009E1}|work123\\work123.csproj|c:\\users\\subhanshh\\desktop\\new folder (2)\\work123\\work123\\models\\human.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{307F2A3F-79E0-40FD-820C-E2831D4009E1}|work123\\work123.csproj|solutionrelative:work123\\models\\human.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{307F2A3F-79E0-40FD-820C-E2831D4009E1}|work123\\work123.csproj|c:\\users\\subhanshh\\desktop\\new folder (2)\\work123\\work123\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{307F2A3F-79E0-40FD-820C-E2831D4009E1}|work123\\work123.csproj|solutionrelative:work123\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Subscription.cs",
+              "DocumentMoniker": "C:\\Users\\subhanshh\\Desktop\\New folder (2)\\work123\\work123\\Models\\Subscription.cs",
+              "RelativeDocumentMoniker": "work123\\Models\\Subscription.cs",
+              "ToolTip": "C:\\Users\\subhanshh\\Desktop\\New folder (2)\\work123\\work123\\Models\\Subscription.cs",
+              "RelativeToolTip": "work123\\Models\\Subscription.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAA5wCoAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T16:33:22.559Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\subhanshh\\Desktop\\New folder (2)\\work123\\work123\\Models\\User.cs",
+              "RelativeDocumentMoniker": "work123\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\subhanshh\\Desktop\\New folder (2)\\work123\\work123\\Models\\User.cs",
+              "RelativeToolTip": "work123\\Models\\User.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAuwLkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T15:14:16.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Human.cs",
+              "DocumentMoniker": "C:\\Users\\subhanshh\\Desktop\\New folder (2)\\work123\\work123\\Models\\Human.cs",
+              "RelativeDocumentMoniker": "work123\\Models\\Human.cs",
+              "ToolTip": "C:\\Users\\subhanshh\\Desktop\\New folder (2)\\work123\\work123\\Models\\Human.cs",
+              "RelativeToolTip": "work123\\Models\\Human.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAowDgAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T15:07:18.07Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\subhanshh\\Desktop\\New folder (2)\\work123\\work123\\Program.cs",
+              "RelativeDocumentMoniker": "work123\\Program.cs",
+              "ToolTip": "C:\\Users\\subhanshh\\Desktop\\New folder (2)\\work123\\work123\\Program.cs",
+              "RelativeToolTip": "work123\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T15:06:54.94Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
